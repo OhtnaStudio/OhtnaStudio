@@ -1,4 +1,7 @@
-# Ohtna Studio
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="logo-sombre.svg">
+  <img src="logo-clair.svg" alt="Ohtna Studio" width="420">
+</picture>
 
 L'IA au service de l'Humain
 
